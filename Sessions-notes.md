@@ -192,18 +192,3 @@ Case insensitivity 	:set ic    / :i (substitute)
 No Case insensitivity 	:set noic
 
 
-
-
-
-LINUX:
-
-There are three types of modes
-1)	ESC mode: You go to ESC mode by default, otherwise press ESC button – (Things we can do in this mode: Search [ / (search word)]
-, copy a line, paste a line, delete a line, copy a word, copy a line, paste a word, undo)
-2)	Colon mode
-3)	Insert mode
-
-Session 11th may:
-
-Q) how to write a script to search for a file or directory in multiple server at once?
-
